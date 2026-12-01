@@ -28,6 +28,10 @@ https://games.kikuta.dev/unfair-go/
 
 囲碁なのに爆弾が使えます。
 
+![爆弾石で周囲3×3の石を消す](/images/unfair-go-advent-2026/bomb.gif)
+
+![寝返りで白石を黒石に変える](/images/unfair-go-advent-2026/convert.gif)
+
 ## 作ったきっかけ
 
 Xでゲーム開発者の方が囲碁を題材にしたゲームを作っているのを見かけていました。
