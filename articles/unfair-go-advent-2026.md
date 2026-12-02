@@ -16,11 +16,11 @@ https://adventar.org/calendars/13101
 
 ![反則囲碁。](/images/unfair-go-advent-2026/cover.jpg)
 
-https://games.kikuta.dev/unfair-go/
-
 プレイヤーだけが反則技を使って、強い囲碁AIに挑むゲームです。ブラウザで無料で遊べます。
 
 一度に複数の石を置いたり、爆弾で石を消したりできます。
+
+https://games.kikuta.dev/unfair-go/
 
 ![爆弾石で周囲3×3の石を消す](/images/unfair-go-advent-2026/bomb.gif)
 
@@ -72,6 +72,10 @@ Xで囲碁を題材にしたゲームを見かけ、僕も作ってみたいと�
 碁盤の大きさ（9路・13路・19路）、先置きする石の数や位置、連打回数などもカスタマイズできます。毎ターン連続で石を置ける設定もあります。
 
 ## 技術的な話
+
+ソースコードはGitHubで公開しています。
+
+https://github.com/kikutadev/unfair-go
 
 ### KataGoをブラウザで動かす
 
@@ -146,9 +150,3 @@ Xで紹介した11月9日と10日の2日間で1,243PV。11月5日〜30日の対�
 囲碁何もわからない（ヒカルの碁は全部読んだ！）ところから、囲碁ゲーム開発をきっかけに囲碁をされている方との交流が生まれ、開発してよかったなーと感じます。
 
 より面白くする反則技やアイデアも募集中です！
-
-https://games.kikuta.dev/unfair-go/
-
-ソースコードも公開しています。
-
-https://github.com/kikutadev/unfair-go
