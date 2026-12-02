@@ -3,7 +3,7 @@ title: "囲碁のルールを知らないけど、強い囲碁AIに勝ちたか�
 emoji: "⚫"
 type: "idea"
 topics: ["囲碁", "ゲーム開発", "個人開発", "webassembly", "katago"]
-published: false
+published: true
 ---
 
 https://adventar.org/calendars/13101
